@@ -1,0 +1,47 @@
+{
+ "app": "organization_app",
+ "creation": "2026-12-23 00:11:13.946120",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "organization-soft",
+   "link_to": "Organization App",
+   "link_type": "Sidebar",
+   "title": "Organization App"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "chart-area",
+   "link_to": "Organization Reports",
+   "link_type": "Sidebar",
+   "title": "Organization Reports"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "database",
+   "link_to": "Organization Masters",
+   "link_type": "Sidebar",
+   "title": "Organization Masters"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "settings",
+   "link_to": "Organization Setting",
+   "link_type": "Sidebar",
+   "title": "Organization Setting"
+  }
+ ],
+ "modified": "2026-12-23 01:11:38.772563",
+ "modified_by": "Administrator",
+ "name": "organization_app",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}

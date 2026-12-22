@@ -1,1 +1,4 @@
 Organization App
+Organization Masters
+Organization Reports
+Organization Setting

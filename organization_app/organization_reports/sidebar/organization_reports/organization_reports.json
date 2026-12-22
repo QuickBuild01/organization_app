@@ -1,0 +1,37 @@
+{
+ "allowed_item_types": [],
+ "app": "organization_app",
+ "creation": "2026-12-23 01:06:38.883357",
+ "docstatus": 0,
+ "doctype": "Sidebar",
+ "editor_roles": [],
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "child": 0,
+   "collapsible": 1,
+   "hidden": 0,
+   "icon": "wallpaper",
+   "indent": 0,
+   "is_default_module": 0,
+   "item_type": "Workspace",
+   "keep_closed": 0,
+   "label": "Home",
+   "link_doctype": "Workspace",
+   "link_to": "Organization Reports",
+   "link_type": "Workspace",
+   "open_in_new_tab": 1,
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-23 02:01:49.066131",
+ "modified_by": "Administrator",
+ "module": "Organization Reports",
+ "name": "Organization Reports",
+ "not_a_desk_shell": 0,
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Organization Reports"
+}
