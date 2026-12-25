@@ -19,26 +19,13 @@
   "section_break_description",
   "description",
   "contact_details_tab",
-  "email",
-  "phone",
-  "mobile_no",
-  "alternate_contact_number",
-  "fax",
-  "column_break_contact",
   "website",
-  "contact_person",
-  "designation",
-  "linkedin",
-  "section_break_address",
-  "country",
-  "state",
-  "district",
-  "city",
-  "column_break_address",
-  "area_locality",
-  "address_line_1",
-  "address_line_2",
-  "pincode",
+  "section_break_contacts",
+  "contacts",
+  "section_break_addresses",
+  "addresses",
+  "section_break_social",
+  "social_links",
   "professional_details_tab",
   "section_break_legal",
   "registration_number",
@@ -56,15 +43,12 @@
   "no_of_employees",
   "fiscal_year_start_date",
   "section_break_bank",
-  "bank_name",
-  "bank_account_number",
-  "column_break_bank",
-  "ifsc_swift_code",
-  "bank_branch",
+  "bank_accounts",
   "attachments_tab",
   "logo",
   "registration_certificate",
-  "other_documents"
+  "section_break_other_documents",
+  "attached_documents"
  ],
  "fields": [
   {
@@ -88,15 +72,15 @@
   },
   {
    "fieldname": "organization_type",
-   "fieldtype": "Select",
+   "fieldtype": "Link",
    "label": "Organization Type",
-   "options": "\nPrivate Limited\nPublic Limited\nProprietorship\nPartnership\nLLP\nNon Profit\nGovernment\nOther"
+   "options": "Organization Type"
   },
   {
    "fieldname": "industry",
-   "fieldtype": "Select",
+   "fieldtype": "Link",
    "label": "Industry",
-   "options": "\nAgriculture\nAutomotive\nBanking & Finance\nConstruction\nConsulting\nEducation\nEnergy & Utilities\nHealthcare\nHospitality\nInformation Technology\nInsurance\nLogistics & Supply Chain\nManufacturing\nMedia & Entertainment\nReal Estate\nRetail\nTelecommunications\nOther"
+   "options": "Industry"
   },
   {
    "fieldname": "column_break_basic",
@@ -104,9 +88,9 @@
   },
   {
    "fieldname": "organization_category",
-   "fieldtype": "Select",
+   "fieldtype": "Link",
    "label": "Organization Category",
-   "options": "\nCustomer\nVendor\nPartner\nCompetitor\nInternal\nProspect"
+   "options": "Organization Category"
   },
   {
    "fieldname": "parent_organization",
@@ -141,110 +125,43 @@
    "label": "Contact Details"
   },
   {
-   "fieldname": "email",
-   "fieldtype": "Data",
-   "label": "Email",
-   "options": "Email"
-  },
-  {
-   "fieldname": "phone",
-   "fieldtype": "Data",
-   "label": "Phone",
-   "options": "Phone"
-  },
-  {
-   "fieldname": "mobile_no",
-   "fieldtype": "Data",
-   "label": "Mobile No",
-   "options": "Phone"
-  },
-  {
-   "fieldname": "alternate_contact_number",
-   "fieldtype": "Data",
-   "label": "Alternate Contact Number",
-   "options": "Phone"
-  },
-  {
-   "fieldname": "fax",
-   "fieldtype": "Data",
-   "label": "Fax"
-  },
-  {
-   "fieldname": "column_break_contact",
-   "fieldtype": "Column Break"
-  },
-  {
    "fieldname": "website",
    "fieldtype": "Data",
    "label": "Website",
    "options": "URL"
   },
   {
-   "fieldname": "contact_person",
-   "fieldtype": "Data",
-   "label": "Primary Contact Person"
-  },
-  {
-   "fieldname": "designation",
-   "fieldtype": "Select",
-   "label": "Designation",
-   "options": "\nOwner / Proprietor\nFounder\nPartner\nDirector\nPresident\nVice President\nCEO\nCFO\nCOO\nCTO\nGeneral Manager\nManager\nHead of Department\nTeam Lead\nExecutive\nOfficer\nConsultant\nOther"
-  },
-  {
-   "fieldname": "linkedin",
-   "fieldtype": "Data",
-   "label": "LinkedIn",
-   "options": "URL"
-  },
-  {
-   "fieldname": "section_break_address",
+   "fieldname": "section_break_contacts",
    "fieldtype": "Section Break",
-   "label": "Address"
+   "label": "Contacts"
   },
   {
-   "fieldname": "country",
-   "fieldtype": "Link",
-   "label": "Country",
-   "options": "Country"
+   "fieldname": "contacts",
+   "fieldtype": "Table",
+   "label": "Contacts",
+   "options": "Organization Contact"
   },
   {
-   "fieldname": "state",
-   "fieldtype": "Data",
-   "label": "State / Province"
+   "fieldname": "section_break_addresses",
+   "fieldtype": "Section Break",
+   "label": "Addresses"
   },
   {
-   "fieldname": "district",
-   "fieldtype": "Data",
-   "label": "District"
+   "fieldname": "addresses",
+   "fieldtype": "Table",
+   "label": "Addresses",
+   "options": "Organization Address"
   },
   {
-   "fieldname": "city",
-   "fieldtype": "Data",
-   "label": "City"
+   "fieldname": "section_break_social",
+   "fieldtype": "Section Break",
+   "label": "Social Links"
   },
   {
-   "fieldname": "column_break_address",
-   "fieldtype": "Column Break"
-  },
-  {
-   "fieldname": "area_locality",
-   "fieldtype": "Data",
-   "label": "Area / Locality"
-  },
-  {
-   "fieldname": "address_line_1",
-   "fieldtype": "Data",
-   "label": "Address Line 1"
-  },
-  {
-   "fieldname": "address_line_2",
-   "fieldtype": "Data",
-   "label": "Address Line 2"
-  },
-  {
-   "fieldname": "pincode",
-   "fieldtype": "Data",
-   "label": "Pincode / Zip Code"
+   "fieldname": "social_links",
+   "fieldtype": "Table",
+   "label": "Social Links",
+   "options": "Organization Social Link"
   },
   {
    "fieldname": "professional_details_tab",
@@ -332,28 +249,10 @@
    "label": "Bank Details"
   },
   {
-   "fieldname": "bank_name",
-   "fieldtype": "Data",
-   "label": "Bank Name"
-  },
-  {
-   "fieldname": "bank_account_number",
-   "fieldtype": "Data",
-   "label": "Bank Account Number"
-  },
-  {
-   "fieldname": "column_break_bank",
-   "fieldtype": "Column Break"
-  },
-  {
-   "fieldname": "ifsc_swift_code",
-   "fieldtype": "Data",
-   "label": "IFSC / SWIFT Code"
-  },
-  {
-   "fieldname": "bank_branch",
-   "fieldtype": "Data",
-   "label": "Bank Branch"
+   "fieldname": "bank_accounts",
+   "fieldtype": "Table",
+   "label": "Bank Accounts",
+   "options": "Bank Account"
   },
   {
    "fieldname": "attachments_tab",
@@ -371,9 +270,15 @@
    "label": "Registration Certificate"
   },
   {
-   "fieldname": "other_documents",
-   "fieldtype": "Attach",
+   "fieldname": "section_break_other_documents",
+   "fieldtype": "Section Break",
    "label": "Other Documents"
+  },
+  {
+   "fieldname": "attached_documents",
+   "fieldtype": "Table",
+   "label": "Other Documents",
+   "options": "Attached Document"
   }
  ],
  "image_field": "logo",
