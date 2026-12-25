@@ -24,9 +24,27 @@
    "open_in_new_tab": 1,
    "show_arrow": 0,
    "type": "Link"
+  },
+  {
+   "added": 0,
+   "child": 0,
+   "collapsible": 1,
+   "hidden": 0,
+   "icon": "settings-2",
+   "indent": 0,
+   "is_default_module": 0,
+   "item_type": "DocType",
+   "keep_closed": 0,
+   "label": "Organization Settings",
+   "link_doctype": "DocType",
+   "link_to": "Organization Settings",
+   "link_type": "DocType",
+   "open_in_new_tab": 1,
+   "show_arrow": 0,
+   "type": "Link"
   }
  ],
- "modified": "2026-12-23 02:01:51.518682",
+ "modified": "2026-12-25 23:22:59.474921",
  "modified_by": "Administrator",
  "module": "Organization Setting",
  "name": "Organization Setting",

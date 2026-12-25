@@ -166,6 +166,12 @@ app_include_icons = "/assets/organization_app/images/icons.svg"
 # 	}
 # }
 
+doc_events = {
+	"*": {
+		"autoname": "organization_app.utils.naming.apply_organization_naming_rule",
+	}
+}
+
 # Scheduled Tasks
 # ---------------
 
