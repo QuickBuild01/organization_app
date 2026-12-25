@@ -25,6 +25,6 @@ def setup_master_data():
 			if frappe.db.exists(doctype, title):
 				continue
 			frappe.get_doc({"doctype": doctype, "title": title}).insert(ignore_permissions=True)
-			print(f"[master_app setup] {doctype}: '{title}' added")
+			print(f"[organization_app setup] {doctype}: '{title}' added")
 
 	frappe.db.commit()
