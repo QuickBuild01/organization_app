@@ -74,12 +74,14 @@
    "fieldname": "organization_type",
    "fieldtype": "Link",
    "label": "Organization Type",
+   "link_filters": "[[\"Organization Type\",\"is_active\",\"=\",1]]",
    "options": "Organization Type"
   },
   {
    "fieldname": "industry",
    "fieldtype": "Link",
    "label": "Industry",
+   "link_filters": "[[\"Industry\",\"is_active\",\"=\",1]]",
    "options": "Industry"
   },
   {
@@ -90,6 +92,7 @@
    "fieldname": "organization_category",
    "fieldtype": "Link",
    "label": "Organization Category",
+   "link_filters": "[[\"Organization Category\",\"is_active\",\"=\",1]]",
    "options": "Organization Category"
   },
   {
