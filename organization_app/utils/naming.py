@@ -20,7 +20,7 @@ def get_organization_fieldname(doctype):
 
 @frappe.whitelist()
 def get_organization_linked_doctypes(doctype, txt, searchfield, start, page_len, filters):
-	"""Link query for Naming Format Rule.document_type.
+	"""Link query for Organization Naming Format Rule.document_type.
 
 	Only offers doctypes that carry a field linking to Organization, since a
 	rule on any other doctype could never be matched to an organization at
@@ -37,7 +37,7 @@ def get_organization_linked_doctypes(doctype, txt, searchfield, start, page_len,
 		FROM `tabDocType` dt
 		INNER JOIN `tabDocField` df ON df.parent = dt.name
 		WHERE dt.istable = 0
-			AND dt.name NOT IN ('Organization Settings', 'Naming Format Rule')
+			AND dt.name NOT IN ('Organization Settings', 'Organization Naming Format Rule')
 			AND df.fieldtype = 'Link'
 			AND df.options = 'Organization'
 			{condition}
@@ -60,7 +60,7 @@ def apply_organization_naming_rule(doc, method=None):
 	block document creation generally.
 	"""
 	try:
-		if doc.doctype in ("Organization Settings", "Naming Format Rule"):
+		if doc.doctype in ("Organization Settings", "Organization Naming Format Rule"):
 			return
 
 		fieldname = get_organization_fieldname(doc.doctype)
@@ -76,7 +76,7 @@ def apply_organization_naming_rule(doc, method=None):
 			return
 
 		id_format = frappe.db.get_value(
-			"Naming Format Rule",
+			"Organization Naming Format Rule",
 			{"parent": settings_name, "document_type": doc.doctype},
 			"id_format",
 		)

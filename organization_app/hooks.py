@@ -60,7 +60,7 @@ add_to_apps_screen = [
 # Svg Icons
 # ------------------
 # include app icons in desk
-app_include_icons = "/assets/organization_app/images/icons.svg"
+# app_include_icons = "/assets/organization_app/images/icons.svg"
 
 # Home Pages
 # ----------
@@ -171,6 +171,8 @@ doc_events = {
 		"autoname": "organization_app.utils.naming.apply_organization_naming_rule",
 	}
 }
+
+after_migrate = ["organization_app.setup.install.setup_master_data"]
 
 # Scheduled Tasks
 # ---------------

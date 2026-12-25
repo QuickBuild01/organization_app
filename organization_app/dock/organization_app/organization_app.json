@@ -8,7 +8,7 @@
   {
    "added": 0,
    "hidden": 0,
-   "icon": "organization-soft",
+   "icon": "building-2",
    "link_to": "Organization App",
    "link_type": "Sidebar",
    "title": "Organization App"
@@ -38,7 +38,7 @@
    "title": "Organization Setting"
   }
  ],
- "modified": "2026-12-23 01:11:38.772563",
+ "modified": "2026-12-26 00:27:13.688603",
  "modified_by": "Administrator",
  "name": "organization_app",
  "owner": "Administrator",

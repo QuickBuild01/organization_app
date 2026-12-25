@@ -5,7 +5,7 @@
  "docstatus": 0,
  "doctype": "Sidebar",
  "editor_roles": [],
- "header_icon": "organization-soft",
+ "header_icon": "building-2",
  "idx": 0,
  "items": [
   {
@@ -99,7 +99,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-23 00:24:18.157392",
+ "modified": "2026-12-26 00:27:13.688603",
  "modified_by": "Administrator",
  "module": "Organization App",
  "name": "Organization App",

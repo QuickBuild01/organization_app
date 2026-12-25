@@ -1,0 +1,92 @@
+{
+ "actions": [],
+ "creation": "2026-12-23 00:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "address_type",
+  "address_line_1",
+  "address_line_2",
+  "column_break_organization_address",
+  "city",
+  "state",
+  "country",
+  "pincode",
+  "coordinates",
+  "is_primary"
+ ],
+ "fields": [
+  {
+   "fieldname": "address_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Address Type",
+   "link_filters": "[[\"Organization Address Type\",\"is_active\",\"=\",1]]",
+   "options": "Organization Address Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "address_line_1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Address Line 1",
+   "reqd": 1
+  },
+  {
+   "fieldname": "address_line_2",
+   "fieldtype": "Data",
+   "label": "Address Line 2"
+  },
+  {
+   "fieldname": "column_break_organization_address",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "City"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Data",
+   "label": "State / Province"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "label": "Country",
+   "options": "Country"
+  },
+  {
+   "fieldname": "pincode",
+   "fieldtype": "Data",
+   "label": "Pincode / Zip Code"
+  },
+  {
+   "fieldname": "coordinates",
+   "fieldtype": "Geolocation",
+   "label": "Coordinates"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_primary",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Primary"
+  }
+ ],
+ "istable": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-26 00:16:10.335781",
+ "modified_by": "Administrator",
+ "module": "Organization Masters",
+ "name": "Organization Address",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

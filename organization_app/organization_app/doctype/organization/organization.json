@@ -2,7 +2,7 @@
  "actions": [],
  "allow_rename": 1,
  "autoname": "field:organization_name",
- "creation": "2026-12-23 00:00:00.000000",
+ "creation": "2026-12-23 00:00:00",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -81,8 +81,8 @@
    "fieldname": "industry",
    "fieldtype": "Link",
    "label": "Industry",
-   "link_filters": "[[\"Industry\",\"is_active\",\"=\",1]]",
-   "options": "Industry"
+   "link_filters": "[[\"Organization Industry\",\"is_active\",\"=\",1]]",
+   "options": "Organization Industry"
   },
   {
    "fieldname": "column_break_basic",
@@ -255,7 +255,7 @@
    "fieldname": "bank_accounts",
    "fieldtype": "Table",
    "label": "Bank Accounts",
-   "options": "Bank Account"
+   "options": "Organization Bank Account"
   },
   {
    "fieldname": "attachments_tab",
@@ -281,13 +281,14 @@
    "fieldname": "attached_documents",
    "fieldtype": "Table",
    "label": "Other Documents",
-   "options": "Attached Document"
+   "options": "Organization Attached Document"
   }
  ],
  "image_field": "logo",
  "index_web_pages_for_search": 1,
+ "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-23 00:00:00.000000",
+ "modified": "2026-12-26 00:16:41.847735",
  "modified_by": "Administrator",
  "module": "Organization App",
  "name": "Organization",
@@ -307,6 +308,7 @@
    "write": 1
   }
  ],
+ "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": []
