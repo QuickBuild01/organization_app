@@ -8,7 +8,7 @@ from frappe.model.naming import make_autoname
 def get_organization_fieldname(doctype):
 	"""Return the fieldname on `doctype` that links to Organization, or None.
 
-	A document can only be matched to an Organization Settings record if it
+	A document can only be matched to an Organization Setting record if it
 	carries this link, so this is also what the naming hook relies on to
 	decide whether a rule can apply at all.
 	"""
@@ -37,7 +37,7 @@ def get_organization_linked_doctypes(doctype, txt, searchfield, start, page_len,
 		FROM `tabDocType` dt
 		INNER JOIN `tabDocField` df ON df.parent = dt.name
 		WHERE dt.istable = 0
-			AND dt.name NOT IN ('Organization Settings', 'Organization Naming Format Rule')
+			AND dt.name NOT IN ('Organization Setting', 'Organization Naming Format Rule')
 			AND df.fieldtype = 'Link'
 			AND df.options = 'Organization'
 			{condition}
@@ -53,14 +53,14 @@ def apply_organization_naming_rule(doc, method=None):
 
 	Overrides a new document's name when the organization it belongs to has
 	configured a Naming Format Rule for doc.doctype. Leaves the doctype's own
-	naming untouched whenever no organization link, no Organization Settings,
+	naming untouched whenever no organization link, no Organization Setting,
 	or no matching rule is found.
 
 	Runs on every single insert across the site, so a failure here must never
 	block document creation generally.
 	"""
 	try:
-		if doc.doctype in ("Organization Settings", "Organization Naming Format Rule"):
+		if doc.doctype in ("Organization Setting", "Organization Naming Format Rule"):
 			return
 
 		fieldname = get_organization_fieldname(doc.doctype)
@@ -71,7 +71,7 @@ def apply_organization_naming_rule(doc, method=None):
 		if not organization:
 			return
 
-		settings_name = frappe.db.get_value("Organization Settings", {"organization": organization})
+		settings_name = frappe.db.get_value("Organization Setting", {"organization": organization})
 		if not settings_name:
 			return
 

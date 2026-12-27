@@ -1,7 +1,7 @@
 // Copyright (c) 2026, sivakumar and contributors
 // For license information, please see license.txt
 
-frappe.ui.form.on("Organization Settings", {
+frappe.ui.form.on("Organization Setting", {
 	refresh: function (frm) {
 		frm.set_query("document_type", "naming_format_rules", function () {
 			return {

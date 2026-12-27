@@ -1,6 +1,6 @@
 {
  "charts": [],
- "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Welcome to the Organization Setting workspace\"}}, {\"type\": \"paragraph\", \"data\": {\"text\": \"Click on the \\u22ef menu to edit\"}}]",
+ "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Welcome to the Organization Settings workspace\"}}, {\"type\": \"paragraph\", \"data\": {\"text\": \"Click on the \\u22ef menu to edit\"}}]",
  "creation": "2026-12-23 01:58:22.162679",
  "custom_blocks": [],
  "docstatus": 0,
@@ -10,13 +10,13 @@
  "idx": 0,
  "indicator_color": "green",
  "is_hidden": 0,
- "label": "Organization Setting",
+ "label": "Organization Settings",
  "link_type": "DocType",
  "links": [],
- "modified": "2026-12-23 02:01:50.211000",
+ "modified": "2026-12-28 02:20:00.000000",
  "modified_by": "Administrator",
- "module": "Organization Setting",
- "name": "Organization Setting",
+ "module": "Organization Settings",
+ "name": "Organization Settings",
  "number_cards": [],
  "owner": "Administrator",
  "public": 1,
@@ -25,6 +25,6 @@
  "sequence_id": 0.0,
  "shortcuts": [],
  "standard": 1,
- "title": "Organization Setting",
+ "title": "Organization Settings",
  "type": "Workspace"
 }

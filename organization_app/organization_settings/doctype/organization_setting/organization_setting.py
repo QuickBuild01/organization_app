@@ -4,5 +4,5 @@
 from frappe.model.document import Document
 
 
-class OrganizationSettings(Document):
+class OrganizationSetting(Document):
 	pass

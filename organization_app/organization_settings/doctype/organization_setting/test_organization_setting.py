@@ -13,9 +13,9 @@ IGNORE_TEST_RECORD_DEPENDENCIES = []  # eg. ["User"]
 
 
 
-class IntegrationTestOrganizationSettings(IntegrationTestCase):
+class IntegrationTestOrganizationSetting(IntegrationTestCase):
 	"""
-	Integration tests for OrganizationSettings.
+	Integration tests for OrganizationSetting.
 	Use this class for testing interactions between multiple components.
 	"""
 

@@ -37,8 +37,8 @@
  "links": [],
  "modified": "2026-12-26 00:16:50.443338",
  "modified_by": "Administrator",
- "module": "Organization Setting",
- "name": "Organization Settings",
+ "module": "Organization Settings",
+ "name": "Organization Setting",
  "naming_rule": "By fieldname",
  "owner": "Administrator",
  "permissions": [

@@ -33,12 +33,12 @@
    "added": 0,
    "hidden": 0,
    "icon": "settings",
-   "link_to": "Organization Setting",
+   "link_to": "Organization Settings",
    "link_type": "Sidebar",
-   "title": "Organization Setting"
+   "title": "Organization Settings"
   }
  ],
- "modified": "2026-12-26 00:27:13.688603",
+ "modified": "2026-12-28 02:10:00.000000",
  "modified_by": "Administrator",
  "name": "organization_app",
  "owner": "Administrator",

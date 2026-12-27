@@ -19,7 +19,7 @@
    "keep_closed": 0,
    "label": "Home",
    "link_doctype": "Workspace",
-   "link_to": "Organization Setting",
+   "link_to": "Organization Settings",
    "link_type": "Workspace",
    "open_in_new_tab": 1,
    "show_arrow": 0,
@@ -35,9 +35,9 @@
    "is_default_module": 0,
    "item_type": "DocType",
    "keep_closed": 0,
-   "label": "Organization Settings",
+   "label": "Organization Setting",
    "link_doctype": "DocType",
-   "link_to": "Organization Settings",
+   "link_to": "Organization Setting",
    "link_type": "DocType",
    "open_in_new_tab": 1,
    "show_arrow": 0,
@@ -77,12 +77,12 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-28 01:05:00.000000",
+ "modified": "2026-12-28 02:30:00.000000",
  "modified_by": "Administrator",
- "module": "Organization Setting",
- "name": "Organization Setting",
+ "module": "Organization Settings",
+ "name": "Organization Settings",
  "not_a_desk_shell": 0,
  "owner": "Administrator",
  "standard": 1,
- "title": "Organization Setting"
+ "title": "Organization Settings"
 }
