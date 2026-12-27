@@ -4,38 +4,43 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "document_type",
-  "attachment",
-  "column_break_attached_document",
-  "expiry_date",
+  "bank_name",
+  "account_number",
+  "column_break_bank_account",
+  "ifsc_swift_code",
+  "branch",
   "is_primary"
  ],
  "fields": [
   {
-   "fieldname": "document_type",
-   "fieldtype": "Link",
+   "fieldname": "bank_name",
+   "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "Document Type",
-   "link_filters": "[[\"Organization Document Type\",\"is_active\",\"=\",1]]",
-   "options": "Organization Document Type",
+   "label": "Bank Name",
    "reqd": 1
   },
   {
-   "fieldname": "attachment",
-   "fieldtype": "Attach",
+   "fieldname": "account_number",
+   "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "Attachment",
+   "label": "Account Number",
    "reqd": 1
   },
   {
-   "fieldname": "column_break_attached_document",
+   "fieldname": "column_break_bank_account",
    "fieldtype": "Column Break"
   },
   {
-   "fieldname": "expiry_date",
-   "fieldtype": "Date",
+   "fieldname": "ifsc_swift_code",
+   "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "Expiry Date"
+   "label": "IFSC / SWIFT Code"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Branch"
   },
   {
    "default": "0",
@@ -48,10 +53,10 @@
  "istable": 1,
  "link_display_mode": "Search",
  "links": [],
- "modified": "2026-12-26 00:16:25.426715",
+ "modified": "2026-12-25 15:15:30.522492",
  "modified_by": "Administrator",
- "module": "Organization Masters",
- "name": "Organization Attached Document",
+ "module": "Organization App",
+ "name": "Organization Bank Account",
  "owner": "Administrator",
  "permissions": [],
  "row_format": "Dynamic",
