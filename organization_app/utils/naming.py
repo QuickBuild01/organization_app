@@ -37,7 +37,7 @@ def get_organization_linked_doctypes(doctype, txt, searchfield, start, page_len,
 		FROM `tabDocType` dt
 		INNER JOIN `tabDocField` df ON df.parent = dt.name
 		WHERE dt.istable = 0
-			AND dt.name NOT IN ('Organization Setting', 'Organization Naming Format Rule')
+			AND dt.name NOT IN ('Organization', 'Organization Setting', 'Organization Naming Format Rule')
 			AND df.fieldtype = 'Link'
 			AND df.options = 'Organization'
 			{condition}
@@ -60,7 +60,7 @@ def apply_organization_naming_rule(doc, method=None):
 	block document creation generally.
 	"""
 	try:
-		if doc.doctype in ("Organization Setting", "Organization Naming Format Rule"):
+		if doc.doctype in ("Organization", "Organization Setting", "Organization Naming Format Rule"):
 			return
 
 		fieldname = get_organization_fieldname(doc.doctype)
